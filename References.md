@@ -12,7 +12,7 @@
   * [Adobe Flash Professional CC](https://helpx.adobe.com/flash.html)
   * [Flash Professional Extension](http://help.adobe.com/zh_CN/flash/cs/extend/index.html)
 * **[Spine](http://esotericsoftware.com/)**: Spine is an animation tool that focuses specifically on 2D animation for games. Spine aims to have an efficient, streamlined workflow, both for creating animations and for making use of those animations in games.[[Github](https://github.com/EsotericSoftware/spine-runtimes)]
-  * 
+  * [JSON format](http://zh.esotericsoftware.com/spine-json-format)
 * **[Dragonbone](http://dragonbones.effecthub.com/)**
   * [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)
   * [DragonBonesDataFormatSpec_V3.0_cn.xml](https://github.com/DragonBones/DesignPanel/blob/dev/docs/DragonBonesDataFormatSpec_V3.0_cn.xml)
