@@ -11,6 +11,7 @@
   * [Adobe Flash Builder](https://www.adobe.com/cfusion/tdrc/index.cfm?product=flash_builder)
   * [Adobe Flash Professional CC](https://helpx.adobe.com/flash.html)
   * [Flash Professional Extension](http://help.adobe.com/zh_CN/flash/cs/extend/index.html)
+    * [Flash XMLUI format](http://blog.csdn.net/huodianyan/article/details/44061995)
 * **[Spine](http://esotericsoftware.com/)**: Spine is an animation tool that focuses specifically on 2D animation for games. Spine aims to have an efficient, streamlined workflow, both for creating animations and for making use of those animations in games.[[Github](https://github.com/EsotericSoftware/spine-runtimes)]
   * [JSON format](http://zh.esotericsoftware.com/spine-json-format)
 * **[Dragonbone](http://dragonbones.effecthub.com/)**
