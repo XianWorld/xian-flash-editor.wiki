@@ -1,3 +1,5 @@
+## Flash Version
+* Flash Professional CS6
 
 ## How to modify and save library item
 1. must reopen the file when you save from other file.
