@@ -19,3 +19,35 @@ Flash will make item.timeline as the main object and make the modification valid
 ```javascript
 dom.editScene(0);
 ```
+
+## Common errors
+1. undefined/null variable check and compare
+
+when layer.parentLayer is undefined, follow will throw error.
+```javascript
+if (layer.parentLayer == skinsFolder) {
+}
+```
+should check before compare.
+```javascript
+if (layer.parentLayer && layer.parentLayer == skinsFolder) {
+}
+```
+
+2. undefined/null check
+
+this will throw unknown error.
+```javascript
+if (layerIndexes == undefined) {
+}
+```
+should be
+```javascript
+if (layerIndexes === undefined) {
+}
+```
+or
+```javascript
+if (!layerIndexes) {
+}
+```
