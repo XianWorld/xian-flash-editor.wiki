@@ -51,3 +51,19 @@ or
 if (!layerIndexes) {
 }
 ```
+
+## About SpriteSheetExporter
+The sprite sheet exported by SpriteSheetExporter is not fit the real size you could measure in Flash, it always 2~4(3) pixels bigger, so you must take it in mind when you want place it in position precisely.
+
+You may recalculate pivot like this:
+```javascript
+//get sprite export size from JSON object
+var ew = frame.frame.w;
+var eh = frame.frame.h;
+//get half of difference value between it and measured size
+var ox = (ew-bounds.width)/2;
+var oy = (eh-bounds.height)/2;
+//recalculate the pivot
+pivotX = -(bounds.left-ox) / (ew);
+pivotY = -(bounds.top-oy) / (eh);
+```
