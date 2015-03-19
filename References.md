@@ -26,6 +26,8 @@
 http://dcode.io
 * **[dcodeIO/ProtoBuf.js](https://github.com/dcodeIO/ProtoBuf.js)**: Protocol Buffers for JavaScript. Finally. 
 http://dcode.io
+* [JSON-js](https://github.com/douglascrockford/JSON-js): JSON in JavaScript 
+http://www.JSON.org/
 
 ### Documentation
 * **[Node.js v0.10.18 手册 & 文档](http://nodeapi.ucdok.com/#/api/)**
